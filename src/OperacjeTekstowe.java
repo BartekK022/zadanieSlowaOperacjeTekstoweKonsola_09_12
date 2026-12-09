@@ -45,4 +45,15 @@ public class OperacjeTekstowe {
         }
         return literyNajczestsza;
     }
+    public static String usunieteDuplikaty(String slowo) {
+        String tekstPoUsunieciu = "";
+        for (int i = 0; i < slowo.length() - 1; i++) {
+            if(slowo.charAt(i) != slowo.charAt(i+1)) {
+                tekstPoUsunieciu += slowo.charAt(i);
+            }
+        }
+        tekstPoUsunieciu += slowo.charAt(slowo.length()-1);
+
+        return tekstPoUsunieciu;
+    }
 }
